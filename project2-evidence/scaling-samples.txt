@@ -1,0 +1,522 @@
+Wed Dec  2 21:13:24 MST 2026
+NAME           REFERENCE                 TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 1%/60%   1         10        10         25m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   1m           44Mi            
+auth-service-6c674c49c4-hjnzz   1m           46Mi            
+Wed Dec  2 21:13:35 MST 2026
+NAME           REFERENCE                 TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 1%/60%   1         10        10         25m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   1m           45Mi            
+auth-service-6c674c49c4-hjnzz   1m           46Mi            
+Wed Dec  2 21:13:45 MST 2026
+NAME           REFERENCE                 TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 1%/60%   1         10        10         25m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   1m           45Mi            
+auth-service-6c674c49c4-hjnzz   1m           46Mi            
+Wed Dec  2 21:13:56 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 242%/60%   1         10        10         25m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   231m         45Mi            
+auth-service-6c674c49c4-hjnzz   253m         46Mi            
+Wed Dec  2 21:14:06 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 242%/60%   1         10        10         25m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   301m         45Mi            
+auth-service-6c674c49c4-hjnzz   290m         46Mi            
+Wed Dec  2 21:14:17 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 295%/60%   1         10        10         25m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   301m         45Mi            
+auth-service-6c674c49c4-hjnzz   290m         46Mi            
+Wed Dec  2 21:14:27 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 279%/60%   1         10        10         26m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   284m         46Mi            
+auth-service-6c674c49c4-hjnzz   274m         46Mi            
+Wed Dec  2 21:14:38 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 279%/60%   1         10        10         26m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   296m         46Mi            
+auth-service-6c674c49c4-hjnzz   284m         46Mi            
+Wed Dec  2 21:14:49 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 290%/60%   1         10        10         26m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   304m         46Mi            
+auth-service-6c674c49c4-hjnzz   277m         46Mi            
+Wed Dec  2 21:14:59 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 290%/60%   1         10        10         26m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   304m         46Mi            
+auth-service-6c674c49c4-hjnzz   277m         46Mi            
+Wed Dec  2 21:15:10 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 290%/60%   1         10        10         26m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   301m         46Mi            
+auth-service-6c674c49c4-hjnzz   284m         46Mi            
+Wed Dec  2 21:15:20 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 292%/60%   1         10        10         26m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   290m         46Mi            
+auth-service-6c674c49c4-hjnzz   271m         46Mi            
+Wed Dec  2 21:15:31 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 280%/60%   1         10        10         27m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   290m         46Mi            
+auth-service-6c674c49c4-hjnzz   271m         46Mi            
+Wed Dec  2 21:15:41 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 297%/60%   1         10        10         27m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   323m         47Mi            
+auth-service-6c674c49c4-hjnzz   271m         46Mi            
+Wed Dec  2 21:15:52 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 297%/60%   1         10        10         27m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   469m         47Mi            
+auth-service-6c674c49c4-hjnzz   290m         46Mi            
+Wed Dec  2 21:16:02 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 379%/60%   1         10        10         27m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   469m         47Mi            
+auth-service-6c674c49c4-hjnzz   369m         46Mi            
+Wed Dec  2 21:16:13 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 419%/60%   1         10        10         27m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   469m         47Mi            
+auth-service-6c674c49c4-hjnzz   369m         46Mi            
+Wed Dec  2 21:16:24 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 419%/60%   1         10        10         28m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   478m         47Mi            
+auth-service-6c674c49c4-hjnzz   377m         46Mi            
+Wed Dec  2 21:16:34 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 427%/60%   1         10        10         28m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   490m         46Mi            
+auth-service-6c674c49c4-hjnzz   397m         46Mi            
+Wed Dec  2 21:16:45 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 443%/60%   1         10        10         28m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   490m         46Mi            
+auth-service-6c674c49c4-hjnzz   397m         46Mi            
+Wed Dec  2 21:16:55 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 435%/60%   1         10        10         28m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   495m         46Mi            
+auth-service-6c674c49c4-hjnzz   375m         46Mi            
+Wed Dec  2 21:17:06 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 435%/60%   1         10        10         28m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   492m         46Mi            
+auth-service-6c674c49c4-hjnzz   382m         46Mi            
+Wed Dec  2 21:17:17 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 437%/60%   1         10        10         28m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   492m         46Mi            
+auth-service-6c674c49c4-hjnzz   382m         46Mi            
+Wed Dec  2 21:17:27 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 438%/60%   1         10        10         29m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   484m         46Mi            
+auth-service-6c674c49c4-hjnzz   392m         46Mi            
+Wed Dec  2 21:17:38 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 438%/60%   1         10        10         29m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   491m         46Mi            
+auth-service-6c674c49c4-hjnzz   381m         46Mi            
+Wed Dec  2 21:17:48 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 436%/60%   1         10        10         29m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   493m         46Mi            
+auth-service-6c674c49c4-hjnzz   386m         46Mi            
+Wed Dec  2 21:17:59 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 439%/60%   1         10        10         29m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   493m         46Mi            
+auth-service-6c674c49c4-hjnzz   386m         46Mi            
+Wed Dec  2 21:18:09 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 439%/60%   1         10        10         29m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   497m         46Mi            
+auth-service-6c674c49c4-hjnzz   371m         46Mi            
+Wed Dec  2 21:18:20 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 434%/60%   1         10        10         29m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   484m         46Mi            
+auth-service-6c674c49c4-hjnzz   373m         46Mi            
+Wed Dec  2 21:18:30 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 428%/60%   1         10        10         30m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   484m         46Mi            
+auth-service-6c674c49c4-hjnzz   373m         46Mi            
+Wed Dec  2 21:18:41 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 431%/60%   1         10        10         30m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   483m         46Mi            
+auth-service-6c674c49c4-hjnzz   380m         46Mi            
+Wed Dec  2 21:18:51 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 431%/60%   1         10        10         30m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   494m         46Mi            
+auth-service-6c674c49c4-hjnzz   385m         46Mi            
+Wed Dec  2 21:19:02 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 439%/60%   1         10        10         30m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   494m         46Mi            
+auth-service-6c674c49c4-hjnzz   385m         46Mi            
+Wed Dec  2 21:19:12 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 440%/60%   1         10        10         30m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   494m         46Mi            
+auth-service-6c674c49c4-hjnzz   386m         46Mi            
+Wed Dec  2 21:19:23 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 440%/60%   1         10        10         31m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   488m         46Mi            
+auth-service-6c674c49c4-hjnzz   388m         46Mi            
+Wed Dec  2 21:19:33 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 438%/60%   1         10        10         31m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   497m         46Mi            
+auth-service-6c674c49c4-hjnzz   399m         46Mi            
+Wed Dec  2 21:19:44 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 448%/60%   1         10        10         31m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   497m         46Mi            
+auth-service-6c674c49c4-hjnzz   399m         46Mi            
+Wed Dec  2 21:19:54 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 448%/60%   1         10        10         31m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   483m         46Mi            
+auth-service-6c674c49c4-hjnzz   384m         46Mi            
+Wed Dec  2 21:20:05 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 433%/60%   1         10        10         31m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   492m         46Mi            
+auth-service-6c674c49c4-hjnzz   404m         46Mi            
+Wed Dec  2 21:20:16 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 448%/60%   1         10        10         31m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   492m         46Mi            
+auth-service-6c674c49c4-hjnzz   404m         46Mi            
+Wed Dec  2 21:20:26 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 431%/60%   1         10        10         32m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   481m         46Mi            
+auth-service-6c674c49c4-hjnzz   382m         46Mi            
+Wed Dec  2 21:20:37 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 431%/60%   1         10        10         32m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   495m         46Mi            
+auth-service-6c674c49c4-hjnzz   382m         46Mi            
+Wed Dec  2 21:20:47 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 438%/60%   1         10        10         32m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   495m         46Mi            
+auth-service-6c674c49c4-hjnzz   382m         46Mi            
+Wed Dec  2 21:20:58 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 443%/60%   1         10        10         32m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   493m         46Mi            
+auth-service-6c674c49c4-hjnzz   393m         46Mi            
+Wed Dec  2 21:21:08 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 443%/60%   1         10        10         32m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   493m         46Mi            
+auth-service-6c674c49c4-hjnzz   390m         46Mi            
+Wed Dec  2 21:21:19 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 441%/60%   1         10        10         32m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   494m         46Mi            
+auth-service-6c674c49c4-hjnzz   392m         46Mi            
+Wed Dec  2 21:21:29 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 443%/60%   1         10        10         33m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   494m         46Mi            
+auth-service-6c674c49c4-hjnzz   392m         46Mi            
+Wed Dec  2 21:21:39 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 443%/60%   1         10        10         33m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   494m         46Mi            
+auth-service-6c674c49c4-hjnzz   392m         46Mi            
+Wed Dec  2 21:21:50 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 443%/60%   1         10        10         33m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   492m         46Mi            
+auth-service-6c674c49c4-hjnzz   389m         46Mi            
+Wed Dec  2 21:22:00 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 440%/60%   1         10        10         33m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   492m         46Mi            
+auth-service-6c674c49c4-hjnzz   389m         46Mi            
+Wed Dec  2 21:22:11 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 440%/60%   1         10        10         33m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   497m         46Mi            
+auth-service-6c674c49c4-hjnzz   384m         46Mi            
+Wed Dec  2 21:22:21 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 440%/60%   1         10        10         33m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   490m         46Mi            
+auth-service-6c674c49c4-hjnzz   384m         46Mi            
+Wed Dec  2 21:22:32 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 437%/60%   1         10        10         34m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   490m         46Mi            
+auth-service-6c674c49c4-hjnzz   384m         46Mi            
+Wed Dec  2 21:22:42 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 433%/60%   1         10        10         34m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   488m         46Mi            
+auth-service-6c674c49c4-hjnzz   378m         46Mi            
+Wed Dec  2 21:22:53 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 433%/60%   1         10        10         34m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   491m         46Mi            
+auth-service-6c674c49c4-hjnzz   378m         46Mi            
+Wed Dec  2 21:23:03 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 434%/60%   1         10        10         34m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   495m         46Mi            
+auth-service-6c674c49c4-hjnzz   387m         46Mi            
+Wed Dec  2 21:23:14 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 441%/60%   1         10        10         34m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   495m         46Mi            
+auth-service-6c674c49c4-hjnzz   387m         46Mi            
+Wed Dec  2 21:23:24 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 441%/60%   1         10        10         35m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   488m         46Mi            
+auth-service-6c674c49c4-hjnzz   377m         46Mi            
+Wed Dec  2 21:23:35 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 432%/60%   1         10        10         35m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   495m         46Mi            
+auth-service-6c674c49c4-hjnzz   387m         46Mi            
+Wed Dec  2 21:23:45 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 441%/60%   1         10        10         35m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   495m         46Mi            
+auth-service-6c674c49c4-hjnzz   387m         46Mi            
+Wed Dec  2 21:23:55 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 440%/60%   1         10        10         35m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   491m         46Mi            
+auth-service-6c674c49c4-hjnzz   389m         46Mi            
+Wed Dec  2 21:24:06 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 440%/60%   1         10        10         35m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   492m         46Mi            
+auth-service-6c674c49c4-hjnzz   398m         46Mi            
+Wed Dec  2 21:24:17 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 445%/60%   1         10        10         35m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   492m         46Mi            
+auth-service-6c674c49c4-hjnzz   398m         46Mi            
+Wed Dec  2 21:24:27 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 426%/60%   1         10        10         36m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   472m         46Mi            
+auth-service-6c674c49c4-hjnzz   380m         46Mi            
+Wed Dec  2 21:24:37 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 426%/60%   1         10        10         36m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   494m         46Mi            
+auth-service-6c674c49c4-hjnzz   403m         46Mi            
+Wed Dec  2 21:24:48 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 448%/60%   1         10        10         36m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   490m         46Mi            
+auth-service-6c674c49c4-hjnzz   416m         46Mi            
+Wed Dec  2 21:24:58 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 453%/60%   1         10        10         36m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   490m         46Mi            
+auth-service-6c674c49c4-hjnzz   416m         46Mi            
+Wed Dec  2 21:25:09 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 453%/60%   1         10        10         36m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   490m         46Mi            
+auth-service-6c674c49c4-hjnzz   380m         46Mi            
+Wed Dec  2 21:25:19 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 435%/60%   1         10        10         36m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   487m         46Mi            
+auth-service-6c674c49c4-hjnzz   380m         46Mi            
+Wed Dec  2 21:25:30 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 432%/60%   1         10        10         37m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   487m         46Mi            
+auth-service-6c674c49c4-hjnzz   380m         46Mi            
+Wed Dec  2 21:25:40 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 432%/60%   1         10        10         37m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   494m         46Mi            
+auth-service-6c674c49c4-hjnzz   375m         46Mi            
+Wed Dec  2 21:25:51 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 435%/60%   1         10        10         37m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   487m         46Mi            
+auth-service-6c674c49c4-hjnzz   377m         46Mi            
+Wed Dec  2 21:26:01 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 431%/60%   1         10        10         37m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   487m         46Mi            
+auth-service-6c674c49c4-hjnzz   377m         46Mi            
+Wed Dec  2 21:26:12 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 433%/60%   1         10        10         37m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   492m         46Mi            
+auth-service-6c674c49c4-hjnzz   374m         46Mi            
+Wed Dec  2 21:26:22 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 433%/60%   1         10        10         37m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   487m         46Mi            
+auth-service-6c674c49c4-hjnzz   381m         46Mi            
+Wed Dec  2 21:26:33 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 434%/60%   1         10        10         38m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   487m         46Mi            
+auth-service-6c674c49c4-hjnzz   381m         46Mi            
+Wed Dec  2 21:26:43 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 435%/60%   1         10        10         38m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   490m         46Mi            
+auth-service-6c674c49c4-hjnzz   381m         46Mi            
+Wed Dec  2 21:26:53 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 435%/60%   1         10        10         38m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   209m         46Mi            
+auth-service-6c674c49c4-hjnzz   167m         46Mi            
+Wed Dec  2 21:27:04 MST 2026
+NAME           REFERENCE                 TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 188%/60%   1         10        10         38m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   1m           46Mi            
+auth-service-6c674c49c4-hjnzz   1m           46Mi            
+Wed Dec  2 21:27:14 MST 2026
+NAME           REFERENCE                 TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 1%/60%   1         10        10         38m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   1m           46Mi            
+auth-service-6c674c49c4-hjnzz   1m           46Mi            
+Wed Dec  2 21:27:25 MST 2026
+NAME           REFERENCE                 TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 1%/60%   1         10        10         39m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   1m           46Mi            
+auth-service-6c674c49c4-hjnzz   1m           46Mi            
+Wed Dec  2 21:27:36 MST 2026
+NAME           REFERENCE                 TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 1%/60%   1         10        10         39m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   1m           45Mi            
+auth-service-6c674c49c4-hjnzz   1m           46Mi            
+Wed Dec  2 21:27:46 MST 2026
+NAME           REFERENCE                 TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 1%/60%   1         10        10         39m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   1m           45Mi            
+auth-service-6c674c49c4-hjnzz   1m           46Mi            
+Wed Dec  2 21:27:56 MST 2026
+NAME           REFERENCE                 TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 1%/60%   1         10        10         39m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   1m           46Mi            
+auth-service-6c674c49c4-hjnzz   1m           46Mi            
+Wed Dec  2 21:28:07 MST 2026
+NAME           REFERENCE                 TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 1%/60%   1         10        10         39m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   1m           45Mi            
+auth-service-6c674c49c4-hjnzz   1m           46Mi            
+Wed Dec  2 21:28:17 MST 2026
+NAME           REFERENCE                 TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 1%/60%   1         10        10         39m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   1m           46Mi            
+auth-service-6c674c49c4-hjnzz   1m           46Mi            
+Wed Dec  2 21:28:28 MST 2026
+NAME           REFERENCE                 TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+auth-service   Deployment/auth-service   cpu: 1%/60%   1         10        10         40m
+NAME                            CPU(cores)   MEMORY(bytes)   
+auth-service-6c674c49c4-6zfxx   1m           46Mi            
+auth-service-6c674c49c4-hjnzz   1m           46Mi            
