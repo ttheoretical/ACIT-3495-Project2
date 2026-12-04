@@ -8,5 +8,4 @@ spec:
   ports:
     - name: health
       port: 8080
-      targetPort: health
-
+      targetPort: 8080
