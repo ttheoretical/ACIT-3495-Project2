@@ -7,11 +7,20 @@ spec:
   containers:
     - name: k6
       image: grafana/k6:latest
+      command:
+        - /bin/sh
+        - -c
       args:
-        - "run"
-        - "--out"
-        - "json=/tmp/k6-results.json"
-        - "/scripts/scaling.js"
+        - |
+          k6 run \
+            --out json=/results/k6-results.json \
+            /scripts/scaling.js \
+            > /results/k6-summary.txt 2>&1
+
+          echo $? > /results/exit-code.txt
+          echo "Load test finished."
+
+          sleep 3600
       env:
         - name: AUTH_URL
           value: "http://auth-service:5001/login"
@@ -21,7 +30,11 @@ spec:
       volumeMounts:
         - name: scripts
           mountPath: /scripts
+        - name: results
+          mountPath: /results
   volumes:
     - name: scripts
       configMap:
         name: k6-script
+    - name: results
+      emptyDir: {}

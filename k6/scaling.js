@@ -6,7 +6,7 @@ const username = __ENV.AUTH_USERNAME;
 const password = __ENV.AUTH_PASSWORD;
 
 if (!username || !password) {
-  throw new Error('Set AUTH_USERNAME and AUTH_PASSWORD for the demo login account.');
+  throw new Error('Set AUTH_USERNAME and AUTH_PASSWORD.');
 }
 
 export const options = {
@@ -19,16 +19,31 @@ export const options = {
     { duration: '1m', target: 2 },
     { duration: '6m', target: 2 },
   ],
+
   thresholds: {
     http_req_failed: ['rate<0.05'],
+    checks: ['rate>0.95'],
   },
+
+  summaryTrendStats: [
+    'avg',
+    'min',
+    'med',
+    'max',
+    'p(90)',
+    'p(95)',
+    'p(99)',
+  ],
 };
 
 export default function () {
   const response = http.post(
     target,
     JSON.stringify({ username, password }),
-    { headers: { 'Content-Type': 'application/json' } },
+    {
+      headers: { 'Content-Type': 'application/json' },
+      tags: { endpoint: 'login' },
+    },
   );
 
   check(response, {
