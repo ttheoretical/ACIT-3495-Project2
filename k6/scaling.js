@@ -11,11 +11,13 @@ if (!username || !password) {
 
 export const options = {
   stages: [
-    { duration: '2m', target: 2 },   // low demand baseline
-    { duration: '2m', target: 10 },  // increasing demand
-    { duration: '4m', target: 50 },  // sustained high demand for scale-out
-    { duration: '2m', target: 10 },  // decreasing demand
-    { duration: '3m', target: 2 },   // low demand for scale-in
+    { duration: '2m', target: 2 },
+    { duration: '2m', target: 10 },
+    { duration: '4m', target: 50 },
+    { duration: '3m', target: 50 },
+    { duration: '2m', target: 10 },
+    { duration: '1m', target: 2 },
+    { duration: '6m', target: 2 },
   ],
   thresholds: {
     http_req_failed: ['rate<0.05'],
