@@ -1,24 +1,34 @@
 import http from 'k6/http';
-import { check } from 'k6';
+import { check, sleep } from 'k6';
 
 const target = __ENV.AUTH_URL || 'http://127.0.0.1:5001/login';
 const username = __ENV.AUTH_USERNAME;
 const password = __ENV.AUTH_PASSWORD;
 
+const quickTest = __ENV.QUICK_TEST === 'true';
+
 if (!username || !password) {
   throw new Error('Set AUTH_USERNAME and AUTH_PASSWORD.');
 }
 
+console.log(`Test mode: ${quickTest ? 'QUICK' : 'FULL'}`);
+
 export const options = {
-  stages: [
-    { duration: '2m', target: 2 },
-    { duration: '2m', target: 10 },
-    { duration: '4m', target: 50 },
-    { duration: '3m', target: 50 },
-    { duration: '2m', target: 10 },
-    { duration: '1m', target: 2 },
-    { duration: '6m', target: 2 },
-  ],
+  stages: quickTest
+    ? [
+        { duration: '10s', target: 1 },
+        { duration: '20s', target: 2 },
+        { duration: '10s', target: 1 },
+      ]
+    : [
+        { duration: '2m', target: 2 },
+        { duration: '2m', target: 10 },
+        { duration: '4m', target: 50 },
+        { duration: '3m', target: 50 },
+        { duration: '2m', target: 10 },
+        { duration: '1m', target: 2 },
+        { duration: '6m', target: 2 },
+      ],
 
   thresholds: {
     http_req_failed: ['rate<0.05'],
@@ -56,4 +66,8 @@ export default function () {
       }
     },
   });
+
+  if (quickTest) {
+    sleep(1);
+  }
 }

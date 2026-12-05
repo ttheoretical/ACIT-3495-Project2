@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: k6-smoke-test
+spec:
+  restartPolicy: Never
+  containers:
+    - name: k6
+      image: grafana/k6:latest
+      args:
+        - "run"
+        - "/scripts/smoke-test.js"
+      env:
+        - name: AUTH_URL
+          value: "http://auth-service:5001/login"
+      envFrom:
+        - secretRef:
+            name: app-secrets
+      volumeMounts:
+        - name: scripts
+          mountPath: /scripts
+  volumes:
+    - name: scripts
+      configMap:
+        name: k6-smoke-script

@@ -5,6 +5,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 NAMESPACE="${NAMESPACE:-default}"
 POD_NAME="k6-load-test"
+QUICK_TEST="${QUICK_TEST:-false}"
 TEST_ID=$(date -u +"%Y%m%d-%H%M%S")
 RESULTS_DIR="$SCRIPT_DIR/results/$TEST_ID"
 
@@ -81,7 +82,12 @@ fi
 echo "Starting k6 load test..."
 
 kubectl -n "$NAMESPACE" create \
-    -f "$SCRIPT_DIR/k6-load-test.yaml"
+    --dry-run=client \
+    -f "$SCRIPT_DIR/k6-load-test.yaml" \
+    -o yaml |
+    kubectl set env --local -f - \
+        QUICK_TEST="$QUICK_TEST" -o yaml |
+    kubectl -n "$NAMESPACE" create -f -
 
 kubectl -n "$NAMESPACE" wait \
     --for=condition=Ready \
