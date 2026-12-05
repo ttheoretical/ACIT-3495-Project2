@@ -27,6 +27,11 @@ spec:
                   key: MONGO_ROOT_PASSWORD
             - name: MONGO_URI
               value: mongodb://admin:$(MONGO_ROOT_PASSWORD)@mongodb:27017/?authSource=admin
+            - name: JWT_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: app-secrets
+                  key: JWT_SECRET
           resources:
             requests:
               cpu: 100m

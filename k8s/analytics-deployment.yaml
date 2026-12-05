@@ -24,4 +24,23 @@ spec:
           image: klntzzzzz/analytics:latest
           imagePullPolicy: Always
           ports:
-          - containerPort: 8080
+            - containerPort: 8080
+          env:
+            - name: MYSQL_HOST
+              value: mysql
+            - name: MYSQL_USER
+              value: admin
+            - name: MYSQL_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: app-secrets
+                  key: MYSQL_PASSWORD
+            - name: MYSQL_DATABASE
+              value: grades
+            - name: MONGO_ROOT_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: app-secrets
+                  key: MONGO_ROOT_PASSWORD
+            - name: MONGO_URI
+              value: "mongodb://admin:$(MONGO_ROOT_PASSWORD)@mongodb:27017/?authSource=admin"
